@@ -1,0 +1,30 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Rahasia dan akun
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+token*.json
+cookies*.txt
+
+# Data pribadi dan hasil unduhan
+data-pribadi/
+unduhan/
+*.log
+
+# Sementara
+tmp/
+temp/
+.cache/
