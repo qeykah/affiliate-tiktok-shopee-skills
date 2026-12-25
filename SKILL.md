@@ -124,3 +124,13 @@ Setiap naskah wajib memuat hook, adegan demo, teks di layar, ucapan, CTA, captio
 - Memakai ulasan palsu, testimoni buatan, atau angka penjualan buatan.
 - Menyarankan membeli klik, pengikut, ulasan, atau interaksi palsu.
 - Menyarankan spam atau pengelakan aturan platform.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah showcase produk dan perbandingan harga yang jujur.
+Urutan pilihan awalnya adalah anime.js lalu D3 lalu PixiJS.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Harga diskon stok dan klaim produk wajib dicek saat konten dibuat. Animasi tidak boleh menyembunyikan kekurangan produk atau membuat perbandingan palsu.

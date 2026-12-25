@@ -72,3 +72,11 @@ Atribusi ini bukan klaim afiliasi, dukungan, atau kemitraan dengan pemilik repo 
 ## Status
 
 Versi awal untuk pemakaian pribadi dan tim kecil. Perbarui catatan komisi dan syarat secara berkala dari sumber resmi.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk showcase produk dan perbandingan harga yang jujur.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.
